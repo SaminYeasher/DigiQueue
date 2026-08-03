@@ -51,8 +51,6 @@ app.*.map.json
 *.jks
 *.keystore
 key.properties
-.env
-.env.*
 *.pem
 *.p12
 
@@ -62,3 +60,5 @@ GoogleService-Info.plist
 firebase_options.dart
 firebase.json
 .firebaserc
+config.bat
+node_modules
