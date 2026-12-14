@@ -47,18 +47,3 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-# Security / Sensitive Files
-*.jks
-*.keystore
-key.properties
-*.pem
-*.p12
-
-# Firebase & Google Cloud Configurations
-google-services.json
-GoogleService-Info.plist
-firebase_options.dart
-firebase.json
-.firebaserc
-config.bat
-node_modules
